@@ -1,16 +1,24 @@
-## Hi there 👋
+🚀 Hi there, I'm Otabek 👋
 
-<!--
-**otabekchorshanbiyev/otabekchorshanbiyev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Software Engineer | Flutter Developer
+📍 Uzbekistan
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔭 About Me
+💡 I love building mobile apps with Flutter & Dart
+🔄 Currently improving my skills and rebuilding my dev career
+📚 Learning: Backend (Go / Python), System Design
+🎯 Goal: Become a strong Full-Stack Software Engineer
+🛠️ Tech Stack
+📱 Flutter, Dart
+🌐 REST API, JSON
+🗄️ Sqflite, Firebase
+⚙️ Git, GitHub
+🌱 Currently Learning
+Backend Development
+Clean Architecture
+🤝 Let's Collaborate
+Open for projects, freelance, and collaborations
+Interested in startup ideas & real-world apps
+📫 Contact Me
+Telegram: @chorshanbiyev_otabel
+Email: otabekchorshanbiyev5161@example.com
