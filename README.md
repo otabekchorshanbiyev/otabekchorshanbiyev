@@ -8,7 +8,7 @@
 ### 🔭 About Me
 - 💡 I love building mobile apps with **Flutter & Dart**
 - 🔄 Currently improving my skills and rebuilding my dev career
-- 📚 Learning: **Backend (Go / Python), System Design**
+- 📚 Learning: **Backend (Java / Go), System Design**
 - 🎯 Goal: Become a strong **Full-Stack Software Engineer**
 
 ---
