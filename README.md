@@ -1,6 +1,6 @@
 ## 🚀 Hi there, I'm Otabek 👋  
 
-💻 **Software Engineer | Flutter Developer**  
+💻 **Software Engineer
 📍 Uzbekistan  
 
 ---
