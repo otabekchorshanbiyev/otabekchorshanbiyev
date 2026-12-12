@@ -14,9 +14,9 @@
 ---
 
 ### 🛠️ Tech Stack
-- 📱 Flutter, Dart  
+- 📱 Android ,Flutter, Java Backend  
 - 🌐 REST API, JSON  
-- 🗄️ Sqflite, Firebase  
+- 🗄️ Sql, Firebase  
 - ⚙️ Git, GitHub  
 
 ---
